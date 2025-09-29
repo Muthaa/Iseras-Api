@@ -36,6 +36,7 @@ alembic upgrade head
 uvicorn app.main:app --reload
 ```
 go to http://127.0.0.1:8000/docs - to view swagger api documentation
+
 ---
 
 ## 🧭 Design North Star
