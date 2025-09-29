@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
+alembic
+mysql-connector-python
+pydantic[email]
+pydantic-settings
+python-multipart
